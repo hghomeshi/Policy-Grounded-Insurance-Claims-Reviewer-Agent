@@ -27,7 +27,7 @@ The system was designed with a **"Safety-First" architecture**, prioritizing zer
 
 ### 3. Logs & Data
 *   **`judge_debug_logs.txt`**: Detailed logs from the LLM-as-a-Judge module. Shows the raw prompt and response for every "Reasoning Quality" grade, providing transparency into the scoring process.
-*   **`example_policy_document.pdf`**: The unstructured policy document used as the knowledge base for the agent.
+*   ***TO RUN THE AGENT***, YOU NEED TO ADD: **`example_policy_document.pdf`**: The unstructured policy document used as the knowledge base for the agent.
 
 ---
 
