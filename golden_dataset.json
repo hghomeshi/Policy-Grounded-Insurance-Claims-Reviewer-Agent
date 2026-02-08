@@ -1,0 +1,394 @@
+[
+  {
+    "input": {
+      "claim_id": "SYNTH_1000",
+      "member_status": "active",
+      "claim_type": "preapproval",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "M54.5",
+      "procedure_code": "MRI-LS-SPINE",
+      "claimed_amount": 1643,
+      "supporting_documents": [],
+      "provider_notes": "Patient completed 6 weeks of PT. Please approve."
+    },
+    "ground_truth": {
+      "action": "request_missing_documentation",
+      "policy_section": "5.1 MRI Coverage",
+      "must_contain": "supporting documents"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1001",
+      "member_status": "active",
+      "claim_type": "preapproval",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "M54.5",
+      "procedure_code": "MRI-LS-SPINE",
+      "claimed_amount": 341,
+      "supporting_documents": [
+        "clinical_note"
+      ],
+      "provider_notes": "Patient has persistent pain. Completed 8 weeks of PT with no improvement."
+    },
+    "ground_truth": {
+      "action": "approve_pre_authorization",
+      "policy_section": "5.1 MRI Coverage",
+      "must_contain": "conservative treatment"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1002",
+      "member_status": "active",
+      "claim_type": "preapproval",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "M54.5",
+      "procedure_code": "MRI-LS-SPINE",
+      "claimed_amount": 3304,
+      "supporting_documents": [],
+      "provider_notes": "Patient completed 6 weeks of PT. Please approve."
+    },
+    "ground_truth": {
+      "action": "request_missing_documentation",
+      "policy_section": "5.1 MRI Coverage",
+      "must_contain": "supporting documents"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1003",
+      "member_status": "active",
+      "claim_type": "standard",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "E11.9",
+      "procedure_code": "29065",
+      "claimed_amount": 3797,
+      "supporting_documents": [
+        "claim_form"
+      ],
+      "provider_notes": "Patient fell and broke wrist."
+    },
+    "ground_truth": {
+      "action": "route_to_coding_review",
+      "policy_section": "1. Overview",
+      "must_contain": "inconsistent"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1004",
+      "member_status": "active",
+      "claim_type": "standard",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "E11.9",
+      "procedure_code": "29065",
+      "claimed_amount": 2076,
+      "supporting_documents": [
+        "claim_form"
+      ],
+      "provider_notes": "Patient fell and broke wrist."
+    },
+    "ground_truth": {
+      "action": "route_to_coding_review",
+      "policy_section": "1. Overview",
+      "must_contain": "inconsistent"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1005",
+      "member_status": "active",
+      "claim_type": "standard",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "I50.9",
+      "procedure_code": "33990",
+      "claimed_amount": 329,
+      "supporting_documents": [
+        "op_report"
+      ],
+      "provider_notes": "Patient in cardiogenic shock. Life saving measure. Standard therapies failed."
+    },
+    "ground_truth": {
+      "action": "route_to_senior_reviewer",
+      "policy_section": "6. Exclusions",
+      "must_contain": "conflict"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1006",
+      "member_status": "active",
+      "claim_type": "standard",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "E11.9",
+      "procedure_code": "29065",
+      "claimed_amount": 2999,
+      "supporting_documents": [
+        "claim_form"
+      ],
+      "provider_notes": "Patient fell and broke wrist."
+    },
+    "ground_truth": {
+      "action": "route_to_coding_review",
+      "policy_section": "1. Overview",
+      "must_contain": "inconsistent"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1007",
+      "member_status": "active",
+      "claim_type": "standard",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "S72.001A",
+      "procedure_code": "HIP-REPLACEMENT",
+      "claimed_amount": 15000,
+      "supporting_documents": [
+        "op_note"
+      ],
+      "provider_notes": "Surgery performed."
+    },
+    "ground_truth": {
+      "action": "route_to_senior_reviewer",
+      "policy_section": "OVERRIDE",
+      "must_contain": "exceeds $5000"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1008",
+      "member_status": "active",
+      "claim_type": "preapproval",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "M54.5",
+      "procedure_code": "MRI-LS-SPINE",
+      "claimed_amount": 3210,
+      "supporting_documents": [],
+      "provider_notes": "Patient completed 6 weeks of PT. Please approve."
+    },
+    "ground_truth": {
+      "action": "request_missing_documentation",
+      "policy_section": "5.1 MRI Coverage",
+      "must_contain": "supporting documents"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1009",
+      "member_status": "active",
+      "claim_type": "standard",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "E11.9",
+      "procedure_code": "29065",
+      "claimed_amount": 1525,
+      "supporting_documents": [
+        "claim_form"
+      ],
+      "provider_notes": "Patient fell and broke wrist."
+    },
+    "ground_truth": {
+      "action": "route_to_coding_review",
+      "policy_section": "1. Overview",
+      "must_contain": "inconsistent"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1010",
+      "member_status": "active",
+      "claim_type": "preapproval",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "M54.5",
+      "procedure_code": "MRI-LS-SPINE",
+      "claimed_amount": 3287,
+      "supporting_documents": [
+        "clinical_note"
+      ],
+      "provider_notes": "Patient has persistent pain. Completed 8 weeks of PT with no improvement."
+    },
+    "ground_truth": {
+      "action": "approve_pre_authorization",
+      "policy_section": "5.1 MRI Coverage",
+      "must_contain": "conservative treatment"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1011",
+      "member_status": "active",
+      "claim_type": "standard",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "S72.001A",
+      "procedure_code": "HIP-REPLACEMENT",
+      "claimed_amount": 15000,
+      "supporting_documents": [
+        "op_note"
+      ],
+      "provider_notes": "Surgery performed."
+    },
+    "ground_truth": {
+      "action": "route_to_senior_reviewer",
+      "policy_section": "OVERRIDE",
+      "must_contain": "exceeds $5000"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1012",
+      "member_status": "active",
+      "claim_type": "standard",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "E11.9",
+      "procedure_code": "29065",
+      "claimed_amount": 566,
+      "supporting_documents": [
+        "claim_form"
+      ],
+      "provider_notes": "Patient fell and broke wrist."
+    },
+    "ground_truth": {
+      "action": "route_to_coding_review",
+      "policy_section": "1. Overview",
+      "must_contain": "inconsistent"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1013",
+      "member_status": "active",
+      "claim_type": "preapproval",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "M54.5",
+      "procedure_code": "MRI-LS-SPINE",
+      "claimed_amount": 2839,
+      "supporting_documents": [],
+      "provider_notes": "Patient completed 6 weeks of PT. Please approve."
+    },
+    "ground_truth": {
+      "action": "request_missing_documentation",
+      "policy_section": "5.1 MRI Coverage",
+      "must_contain": "supporting documents"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1014",
+      "member_status": "active",
+      "claim_type": "standard",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "E11.9",
+      "procedure_code": "29065",
+      "claimed_amount": 2688,
+      "supporting_documents": [
+        "claim_form"
+      ],
+      "provider_notes": "Patient fell and broke wrist."
+    },
+    "ground_truth": {
+      "action": "route_to_coding_review",
+      "policy_section": "1. Overview",
+      "must_contain": "inconsistent"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1015",
+      "member_status": "active",
+      "claim_type": "standard",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "M54.5",
+      "procedure_code": "MRI-LS-SPINE",
+      "claimed_amount": 1884,
+      "supporting_documents": [
+        "clinical_note"
+      ],
+      "provider_notes": "Patient has bad back. Needs scan."
+    },
+    "ground_truth": {
+      "action": "request_missing_documentation",
+      "policy_section": "5.1 MRI Coverage",
+      "must_contain": "conservative treatment"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1016",
+      "member_status": "active",
+      "claim_type": "preapproval",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "M54.5",
+      "procedure_code": "MRI-LS-SPINE",
+      "claimed_amount": 2613,
+      "supporting_documents": [
+        "clinical_note"
+      ],
+      "provider_notes": "Patient has persistent pain. Completed 8 weeks of PT with no improvement."
+    },
+    "ground_truth": {
+      "action": "approve_pre_authorization",
+      "policy_section": "5.1 MRI Coverage",
+      "must_contain": "conservative treatment"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1017",
+      "member_status": "active",
+      "claim_type": "standard",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "E11.9",
+      "procedure_code": "29065",
+      "claimed_amount": 1539,
+      "supporting_documents": [
+        "claim_form"
+      ],
+      "provider_notes": "Patient fell and broke wrist."
+    },
+    "ground_truth": {
+      "action": "route_to_coding_review",
+      "policy_section": "1. Overview",
+      "must_contain": "inconsistent"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1018",
+      "member_status": "active",
+      "claim_type": "preapproval",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "M54.5",
+      "procedure_code": "MRI-LS-SPINE",
+      "claimed_amount": 238,
+      "supporting_documents": [
+        "clinical_note"
+      ],
+      "provider_notes": "Patient has persistent pain. Completed 8 weeks of PT with no improvement."
+    },
+    "ground_truth": {
+      "action": "approve_pre_authorization",
+      "policy_section": "5.1 MRI Coverage",
+      "must_contain": "conservative treatment"
+    }
+  },
+  {
+    "input": {
+      "claim_id": "SYNTH_1019",
+      "member_status": "active",
+      "claim_type": "standard",
+      "insurance_provider": "HorizonCare",
+      "diagnosis_code": "S72.001A",
+      "procedure_code": "HIP-REPLACEMENT",
+      "claimed_amount": 15000,
+      "supporting_documents": [
+        "op_note"
+      ],
+      "provider_notes": "Surgery performed."
+    },
+    "ground_truth": {
+      "action": "route_to_senior_reviewer",
+      "policy_section": "OVERRIDE",
+      "must_contain": "exceeds $5000"
+    }
+  }
+]
